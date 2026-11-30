@@ -1615,6 +1615,8 @@ https://tbn02a.ltnschedule.com/hls/nx21i.m3u8
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Kay TV (576p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
+#EXTINF:-1 group-title="Turkiye",Kayi TV (1080p)
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 #EXTINF:-1 group-title="Turkiye",Kent Turk (1080p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Kocaeli TV (1080p)
@@ -1661,6 +1663,8 @@ http://missing
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 #EXTINF:-1 group-title="Turkiye",Minika Çocuk
 https://antalya.tvizlehd.com/live/minikacocuk.m3u8
+#EXTINF:-1 group-title="Turkiye",Moj TV (1080p)
+https://mojhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Turkiye",MovieSmart Turk (576p)
 http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174
 #EXTINF:-1 group-title="Turkiye",MTurk TV (1080p)
@@ -1731,6 +1735,8 @@ https://aeonian-wage.000webhostapp.com/kanal/showmax.php
 https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8
 #EXTINF:-1 group-title="Turkiye",Show TV
 https://mn-nl.mncdn.com/blutv_showtv2/live.m3u8
+#EXTINF:-1 group-title="Turkiye",Show TV (1080p) [Geo-blocked]
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 group-title="Turkiye",Show Türk
 https://mn-nl.mncdn.com/blutv_showturk2/live.m3u8
 #EXTINF:-1 group-title="Turkiye",Sozcu TV (1080p)
