@@ -1732,7 +1732,7 @@ https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 group-title="Turkiye",Show Max
 https://aeonian-wage.000webhostapp.com/kanal/showmax.php
 #EXTINF:-1 group-title="Turkiye",Show Turk (1080p)
-https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
 #EXTINF:-1 group-title="Turkiye",Show TV
 https://mn-nl.mncdn.com/blutv_showtv2/live.m3u8
 #EXTINF:-1 group-title="Turkiye",Show TV (1080p) [Geo-blocked]
@@ -1837,7 +1837,7 @@ https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Turksat Tanitim (1080p) [Geo-blocked]
 http://176.65.153.26:6004/play/a02s/index.m3u8
-#EXTINF:-1 group-title="Turkiye",TV 1 (720p)
+#EXTINF:-1 group-title="Turkiye",TV 1 (Turkiye) (720p)
 https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",TV 264 (1080p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
