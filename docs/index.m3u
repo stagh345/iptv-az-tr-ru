@@ -163,8 +163,8 @@ http://stream.mcquack.net/364/index.m3u8
 http://88.212.15.50/live/test_bober/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Boks TV (720p)
 http://31.148.48.15/Boks_TV/index.m3u8
-#EXTINF:-1 group-title="Russia",Bollywood HD (576p)
-http://176.118.197.101/Bollywood_HD/index.m3u8
+#EXTINF:-1 group-title="Russia",Bollywood HD (1080p)
+http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 group-title="Russia",Bollywood HD Russia (576p)
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 group-title="Russia",BRIDGE (576p)
@@ -1319,8 +1319,6 @@ http://stream.mcquack.net/76/index.m3u8
 https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
 #EXTINF:-1 group-title="Russia",Vremya (720p)
 https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8
-#EXTINF:-1 group-title="Russia",Yalta TV (480p) [Geo-blocked]
-http://195.26.83.96:7029/play/a006
 #EXTINF:-1 group-title="Russia",YaPervyy (1080p)
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Yuvelirochka (576p)
@@ -1369,6 +1367,8 @@ https://hls.4utv.live/hls/stream.m3u8
 http://antalya.tvizlehd.com/live/ahaber.m3u8
 #EXTINF:-1 group-title="Turkiye",A Haber (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+#EXTINF:-1 group-title="Turkiye",A Para (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 group-title="Turkiye",a Spor
 https://trkvz-live.daioncdn.net/aspor/aspor.m3u8
 #EXTINF:-1 group-title="Turkiye",A Spor SD (1080p)
@@ -1447,7 +1447,7 @@ https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Cartoon Network (Turkiye)
 http://176.65.153.40:6002/play/a013/index.m3u8
-#EXTINF:-1 group-title="Turkiye",Cay TV (720p)
+#EXTINF:-1 group-title="Turkiye",Cay TV (1080i) [Geo-blocked]
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Cekmekoy TV (1080p)
 https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8
