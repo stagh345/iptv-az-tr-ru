@@ -21,14 +21,12 @@ https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
 https://xezer.tvstream.az/hls/stream/index.m3u8
 #EXTINF:-1 group-title="Russia",+TV (576p) [Geo-blocked]
 https://stream.plustv.by/plustv-web/plustv/playlist.m3u8
-#EXTINF:-1 group-title="Russia",.black (576p)
-http://stream.mcquack.net/263/index.m3u8
 #EXTINF:-1 group-title="Russia",.red (576p)
 http://5.188.159.128:8070/RED/index.m3u8
 #EXTINF:-1 group-title="Russia",.red HD (1080p)
 http://178.134.1.158:8081/red/index.m3u8
 #EXTINF:-1 group-title="Russia",.sci-fi (576p)
-http://s7.merlive.am/Sci-Fi/index.m3u8
+http://31.148.48.15/SONY_SCI_FI/index.m3u8
 #EXTINF:-1 group-title="Russia",100% NEWS (576p)
 http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 #EXTINF:-1 group-title="Russia",15+ Music (1080p)
@@ -48,7 +46,7 @@ https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/ind
 #EXTINF:-1 group-title="Russia",360° News (1080p)
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 #EXTINF:-1 group-title="Russia",365 days TV (576p)
-http://stream.mcquack.net/70/index.m3u8
+https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",3ABN Russia (720p)
 https://hls.tv.3angels.ru/stream.m3u8
 #EXTINF:-1 group-title="Russia",5 minut tishiny (1080p)
@@ -60,9 +58,9 @@ http://91.214.48.158:4022/udp/224.2.2.4:10000
 #EXTINF:-1 group-title="Russia",86 (1080p) [Not 24/7]
 https://sitv.ru/hls/s86.m3u8
 #EXTINF:-1 group-title="Russia",A1 (576p)
-http://s7.merlive.am/Amedia1/index.m3u8
+http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 group-title="Russia",A2 (576p)
-http://s7.merlive.am/Amedia2/index.m3u8
+http://58.147.140.106:8000/play/a0jj/index.m3u8
 #EXTINF:-1 group-title="Russia",Abaza TV (1080p)
 https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
 #EXTINF:-1 group-title="Russia",Afontovo
@@ -75,16 +73,14 @@ https://st2.mediabay.tv/KG_KTRK-Ala-too/playlist.m3u8
 https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",alpha Cinema (1080p)
 https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
-#EXTINF:-1 group-title="Russia",Amedia Hit (1080p)
-http://stream.mcquack.net/162/index.m3u8
+#EXTINF:-1 group-title="Russia",Amedia Hit (720p)
+http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Amedia Premium (720p)
 http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Angel TV Russian (720p)
 https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Ani (576p)
 http://46.32.176.50/anitv/index.m3u8
-#EXTINF:-1 group-title="Russia",Animal Planet (Russia) (1080p)
-http://stream.mcquack.net/114/index.m3u8
 #EXTINF:-1 group-title="Russia",ANTENNA 2000s Movies
 https://live.antenna-tv.com/2000s/index.m3u8
 #EXTINF:-1 group-title="Russia",ANTENNA 70s Movies
@@ -155,8 +151,6 @@ http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
 https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Arktika 24 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
-#EXTINF:-1 group-title="Russia",Armenia TV Satellite (576p)
-http://stream.mcquack.net/175/index.m3u8
 #EXTINF:-1 group-title="Russia",Arsenal (576p)
 https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",ART (576p)
@@ -171,12 +165,12 @@ https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Atameken Business (576p)
 https://fs.uplink.kz/atameken/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Russia",ATR (1080p)
-http://stream.mcquack.net/244/index.m3u8
+#EXTINF:-1 group-title="Russia",ATR (720p)
+https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8
 #EXTINF:-1 group-title="Russia",Auto Plus (1080p)
 https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Avto24 (576p)
-http://s7.merlive.am/avto24/index.m3u8
+https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Baby Time (576p)
 http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 group-title="Russia",Balabol (1080p)
@@ -217,8 +211,6 @@ https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
 http://gohoski.fvds.ru:3000/mediabay/611/index.m3u8
 #EXTINF:-1 group-title="Russia",Black Sea TV
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
-#EXTINF:-1 group-title="Russia",Blokbaster HD (1080p)
-http://stream.mcquack.net/364/index.m3u8
 #EXTINF:-1 group-title="Russia",Bober (576p)
 http://88.212.15.50/live/test_bober/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Boks TV (720p)
@@ -235,8 +227,6 @@ http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
 #EXTINF:-1 group-title="Russia",BRIDGE Deluxe (1080p)
 http://31.148.48.15/Bridge_TV_HD/index.m3u8
-#EXTINF:-1 group-title="Russia",BRIDGE Deluxe HD (576p)
-http://stream.mcquack.net/92/index.m3u8
 #EXTINF:-1 group-title="Russia",BRIDGE Hits (576p)
 http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 #EXTINF:-1 group-title="Russia",BRIDGE Jazz (720p) [Geo-blocked]
@@ -256,7 +246,7 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
 #EXTINF:-1 group-title="Russia",BST (1080p)
 http://bst.bratsk.ru/hls/bst2/index.m3u8
 #EXTINF:-1 group-title="Russia",Carousel (1080p)
-http://s7.merlive.am/Karusel/index.m3u8
+https://stream.russian-tv.com/stream?channel=karusel
 #EXTINF:-1 group-title="Russia",Carousel +4 (720p)
 http://185.37.150.46/Karusel/index.m3u8
 #EXTINF:-1 group-title="Russia",Carousel International (576p)
@@ -280,7 +270,7 @@ http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 group-title="Russia",Channel 5 International (576i)
 https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
 #EXTINF:-1 group-title="Russia",Channel 7 (Kazakhstan) (576p)
-http://stream.mcquack.net/27/index.m3u8
+https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Channel 8 (Russia) (576p)
 http://45.11.139.43:8555/8kanal/index.m3u8
 #EXTINF:-1 group-title="Russia",Channel 8 International (576p) [Geo-blocked]
@@ -345,8 +335,6 @@ https://cityeden.catcast.tv/content/46421/index.m3u8
 https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 group-title="Russia",City Eden TV [Not 24/7]
 https://cityeden.catcast.tv/content/34246/index.m3u8
-#EXTINF:-1 group-title="Russia",Classic Music (1080p)
-http://stream.mcquack.net/312/index.m3u8
 #EXTINF:-1 group-title="Russia",Crimea 24 (576p)
 https://streaming.televizor-24-tochka.ru/live/28.m3u8
 #EXTINF:-1 group-title="Russia",Current Time TV (1080p)
@@ -367,14 +355,8 @@ https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
 https://autopilot.catcast.tv/content/38720/index.m3u8
 #EXTINF:-1 group-title="Russia",Detvora+ (1080p)
 https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
-#EXTINF:-1 group-title="Russia",Dikaya okhota HD (1080p)
-http://stream.mcquack.net/274/index.m3u8
-#EXTINF:-1 group-title="Russia",Dikaya rybalka HD (1080p)
-http://stream.mcquack.net/275/index.m3u8
 #EXTINF:-1 group-title="Russia",Dikij (576p)
 https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Russia",Discovery Channel (Russia) (1080p)
-http://stream.mcquack.net/177/index.m3u8
 #EXTINF:-1 group-title="Russia",Doctor (1080p)
 http://31.148.48.15/Doktor/index.m3u8
 #EXTINF:-1 group-title="Russia",DocuBox Russia
@@ -386,7 +368,7 @@ https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Dom kino Premium (1080p)
 http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Dom kino Premium HD (1080p)
-http://stream.mcquack.net/108/index.m3u8
+https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Domashnie Zhivotnye (576p)
 https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Domashniy (576p)
@@ -395,14 +377,10 @@ http://31.148.5.241/kanal_14/index.m3u8
 https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Dorama (1080p)
 https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Russia",Dorama HD (1080p)
-http://stream.mcquack.net/412/index.m3u8
 #EXTINF:-1 group-title="Russia",Drive (576i)
 https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Duma TV (720p)
 http://185.23.80.23:8080/DumaTV/index.m3u8
-#EXTINF:-1 group-title="Russia",Dushevnoe HD (1080p)
-http://stream.mcquack.net/213/index.m3u8
 #EXTINF:-1 group-title="Russia",DW Russian (1080p)
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1 group-title="Russia",ElTR (480p) [Not 24/7]
@@ -411,8 +389,6 @@ http://gohoski.fvds.ru:3000/mediabay/162/index.m3u8
 http://31.148.48.15/English_club_TV_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Enisey (576p)
 http://tshift-1.telecoma.tv/enisei/index.m3u8
-#EXTINF:-1 group-title="Russia",eQtv
-http://91.228.35.249:8001/1:0:1:72:2FA8:13E:820000:0:0:0
 #EXTINF:-1 group-title="Russia",ETV+ (720p)
 https://sb.err.ee/live/etvpluss.m3u8
 #EXTINF:-1 group-title="Russia",Eurasia (720p)
@@ -427,8 +403,6 @@ https://s7.iptv-24.net/1439/playlist.m3u8
 https://s7.iptv-24.net/1452/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Evrokino (576p)
 http://176.118.197.101/Evrokino/index.m3u8
-#EXTINF:-1 group-title="Russia",Evrokino HD (1080p)
-http://stream.mcquack.net/385/index.m3u8
 #EXTINF:-1 group-title="Russia",Exclusiv TV
 rtmp://89.28.25.122/live/tnt_md
 #EXTINF:-1 group-title="Russia",Extreme Sports Channel (576p)
@@ -436,13 +410,13 @@ http://46.32.176.50/extremesport/index.m3u8
 #EXTINF:-1 group-title="Russia",FAN (1080p)
 http://31.148.48.15/Fan/index.m3u8
 #EXTINF:-1 group-title="Russia",Fashion&LifeStyle (1080p)
-http://stream.mcquack.net/119/index.m3u8
+http://31.148.48.15/Fashion_One_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",FashionTV (Russia) (1080p)
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Fauna (576p)
-http://stream.mcquack.net/401/index.m3u8
 #EXTINF:-1 group-title="Russia",Feniks plus Kino (576p)
 http://31.148.48.15/Feniks_plus_kino/index.m3u8
+#EXTINF:-1 group-title="Russia",FightBox Rossiya
+http://194.213.121.1:4321/udp/228.0.0.229:1234
 #EXTINF:-1 group-title="Russia",FILMBOX+ One Ukraine & Baltics (450p) [Geo-blocked]
 https://s70378.cdn.ngenix.net/filmbox/index.m3u8
 #EXTINF:-1 group-title="Russia",FilmUADrama
@@ -452,25 +426,17 @@ http://rtmp.one.by:1300
 #EXTINF:-1 group-title="Russia",First Music Channel Russia (1080p)
 http://rtmp.one.by:2300
 #EXTINF:-1 group-title="Russia",FON Music (576p)
-http://s7.merlive.am/TNTMusic/index.m3u8
+https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",FON TV (1080p)
 https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Food Network (Russia) (1080p)
-http://stream.mcquack.net/298/index.m3u8
-#EXTINF:-1 group-title="Russia",Fox (Russia) (576p)
-http://stream.mcquack.net/182/index.m3u8
-#EXTINF:-1 group-title="Russia",Fox Life (576p)
-http://stream.mcquack.net/129/index.m3u8
 #EXTINF:-1 group-title="Russia",FREEDOM (1080p)
 https://dash4.antik.sk/live/test_uatv/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Friday! (576p)
 http://31.148.5.241/kanal_16/index.m3u8
 #EXTINF:-1 group-title="Russia",Friday! International Kazakhstan (576p)
 https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Russia",Gagsnetwork (576p)
-http://s7.merlive.am/gagsnetwork/index.m3u8
-#EXTINF:-1 group-title="Russia",Glazami Turista (1080p)
-http://s7.merlive.am/glazamituristahd/index.m3u8
+#EXTINF:-1 group-title="Russia",Glazami Turista (576i)
+https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Gorodskoy telekanal (720p)
 https://gtk.tv/hls/gtyar.m3u8
 #EXTINF:-1 group-title="Russia",Govorit Moskva (720p)
@@ -485,8 +451,6 @@ http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Hit FM (1080p)
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Hit HD (1080p)
-http://stream.mcquack.net/363/index.m3u8
 #EXTINF:-1 group-title="Russia",Hollywood (1080p)
 http://31.148.48.15/MGM_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Home 4K
@@ -507,24 +471,20 @@ https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Inter+ HD
 https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
-#EXTINF:-1 group-title="Russia",Investigation Discovery (Russia) (1080p)
-http://stream.mcquack.net/205/index.m3u8
 #EXTINF:-1 group-title="Russia",Istoki (1080p)
 https://istoki.tv/live/stream1/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Istoriya (576p)
-http://s7.merlive.am/History2/index.m3u8
+https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Izvestia (1080p)
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Jibek Joly (576p)
 https://fs.uplink.kz/jibek_joly/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Jibek Joly HD (1080p)
 https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Kapitan Fantastika (1080p)
-http://stream.mcquack.net/144/index.m3u8
+#EXTINF:-1 group-title="Russia",Kapitan Fantastika (576p)
+https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Kavkaz 24 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
-#EXTINF:-1 group-title="Russia",Kentron TV (1080p)
-http://stream.mcquack.net/39/index.m3u8
 #EXTINF:-1 group-title="Russia",Khabar (576p)
 https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",KHL (720p)
@@ -533,14 +493,8 @@ http://31.148.48.15/KHL_TV/index.m3u8
 https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560706/index.mpd
 #EXTINF:-1 group-title="Russia",Kineko (1080p)
 http://31.148.48.15/Kineko_HD/index.m3u8
-#EXTINF:-1 group-title="Russia",Kineko HD (1080p)
-http://s7.merlive.am/kineko/index.m3u8
-#EXTINF:-1 group-title="Russia",Kino 1 (Russia) [Not 24/7]
+#EXTINF:-1 group-title="Russia",Kino 1 [Not 24/7]
 http://kino-1.catcast.tv/content/38617/index.m3u8
-#EXTINF:-1 group-title="Russia",Kino 1 (Ukraine) (1080p)
-http://stream.mcquack.net/395/index.m3u8
-#EXTINF:-1 group-title="Russia",Kino 2 (1080p)
-http://stream.mcquack.net/465/index.m3u8
 #EXTINF:-1 group-title="Russia",Kino 24 (720p)
 http://sirius.greenhosting.ru/Kino24Ru/video.m3u8
 #EXTINF:-1 group-title="Russia",Kino TV (720p)
@@ -552,51 +506,45 @@ https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",KinoHit (1080p)
 https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Kinokomedija (576p)
-http://s7.merlive.am/Kinokomedia/index.m3u8
+https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Kinoman (576p)
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 group-title="Russia",Kinomix (576p)
 http://93.170.254.17/Kinomiks/index.m3u8
-#EXTINF:-1 group-title="Russia",Kinomix HD (1080p)
-http://s7.merlive.am/Kinomix/index.m3u8
 #EXTINF:-1 group-title="Russia",Kinopokaz (1080p)
 https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Kinopremyera (1080p)
-http://s7.merlive.am/Kinopremera/index.m3u8
+https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",KinoSat (576p)
 http://31.148.48.15/Kineko/index.m3u8
 #EXTINF:-1 group-title="Russia",Kinosemja (576p)
-http://s7.merlive.am/Kinosemya/index.m3u8
+https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Kinoseriya (576p)
-http://s7.merlive.am/Kinoseria/index.m3u8
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Kinosvidanie (1080p)
 https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Russia",Kinouzhas (1080p)
-http://s7.merlive.am/Kinoujas/index.m3u8
+#EXTINF:-1 group-title="Russia",Kinouzhas (576p)
+https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Klukva TV (1080p)
 https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Komedia (576p)
 http://176.118.197.101/Komediya/index.m3u8
-#EXTINF:-1 group-title="Russia",Komediynoe HD (1080p)
-http://stream.mcquack.net/74/index.m3u8
 #EXTINF:-1 group-title="Russia",Kongress TV (1080p)
 https://live-3.otcnet.ru/congresstv/index.m3u8
 #EXTINF:-1 group-title="Russia",Krik-TV (1080p)
 http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
 #EXTINF:-1 group-title="Russia",KTK (576p)
-http://stream.mcquack.net/26/index.m3u8
+https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",KTK HD (720p) [Not 24/7]
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Kto est kto (576p)
-http://s7.merlive.am/ktoestkto/index.m3u8
-#EXTINF:-1 group-title="Russia",KTOKUDA (576p)
-http://s7.merlive.am/ktokuda/index.m3u8
+http://31.148.48.15/Kto_est_kto/index.m3u8
 #EXTINF:-1 group-title="Russia",Kuban 24 (480p) [Geo-blocked]
 http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 #EXTINF:-1 group-title="Russia",Kuban 24 SD [Geo-blocked]
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
 #EXTINF:-1 group-title="Russia",Kuhnya (576p)
-http://stream.mcquack.net/179/index.m3u8
+https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Kulinar TV (576p)
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 group-title="Russia",Kuraj-TV (576p)
@@ -605,8 +553,6 @@ https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 http://178.124.179.122:8080/KVN-TV/index.m3u8
 #EXTINF:-1 group-title="Russia",Lapki Live (576p)
 https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Russia",Law TV (1080p)
-http://stream.mcquack.net/406/index.m3u8
 #EXTINF:-1 group-title="Russia",LDPR TV (1080p)
 http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Legendarnyy 24
@@ -636,7 +582,7 @@ https://stream.kaztrk.kz/regional/mangystautv/index.m3u8
 #EXTINF:-1 group-title="Russia",Match! Arena (720p)
 http://31.148.48.15/Match_Arena_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Match! Boets (576p)
-http://stream.mcquack.net/112/index.m3u8
+http://31.148.48.15/Match_Boec/index.m3u8
 #EXTINF:-1 group-title="Russia",Match! Igra (720p)
 http://31.148.48.15/Match_Igra_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Match! Planeta (576p)
@@ -649,8 +595,8 @@ http://31.148.48.15/Match_Strana/index.m3u8
 http://31.148.5.241/kanal_3/index.m3u8
 #EXTINF:-1 group-title="Russia",MCM Top (Russia) (576p)
 http://46.32.176.50/mcmtop/index.m3u8
-#EXTINF:-1 group-title="Russia",Mezzo Live (1080p)
-http://stream.mcquack.net/276/index.m3u8
+#EXTINF:-1 group-title="Russia",Mezzo Live
+http://45.84.187.172:3001/udp/239.10.10.76:5000
 #EXTINF:-1 group-title="Russia",Millet (720p)
 https://live1.1tvcrimea.ru/milletlive.m3u8
 #EXTINF:-1 group-title="Russia",Mini Disco (720p) [Geo-blocked]
@@ -695,8 +641,6 @@ https://void.greenhosting.ru/MovifyKino_Mpeg4/index.m3u8
 https://moymir.ru/hls/onair.m3u8
 #EXTINF:-1 group-title="Russia",Moya Planeta (720p)
 http://31.148.48.15/Moya_Planeta_HD/index.m3u8
-#EXTINF:-1 group-title="Russia",Moya stikhiya HD (1080p)
-http://stream.mcquack.net/141/index.m3u8
 #EXTINF:-1 group-title="Russia",MTRK (576p)
 https://tvcdn01.esilnet.kz/tv/mtrk/index.m3u8
 #EXTINF:-1 group-title="Russia",MTV Volgograd (720p) [Not 24/7]
@@ -704,7 +648,7 @@ http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3
 #EXTINF:-1 group-title="Russia",Mult (1080p)
 http://31.148.48.15/Mult_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Mult i muzyka (576p)
-http://stream.mcquack.net/82/index.m3u8
+http://31.148.48.15/Multimuzika/index.m3u8
 #EXTINF:-1 group-title="Russia",Mult International (576p)
 https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Multilandia (1080p)
@@ -716,33 +660,21 @@ https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m
 #EXTINF:-1 group-title="Russia",Muz-TV (1080p)
 https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Muzhskoe kino (576p)
-http://stream.mcquack.net/107/index.m3u8
+https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Muzhskoy HD (1080p)
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Muzyka 1 [Not 24/7]
 https://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1 group-title="Russia",Muzyka Kino [Not 24/7]
 https://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:-1 group-title="Russia",Muzyka Live (576p)
-http://stream.mcquack.net/303/index.m3u8
 #EXTINF:-1 group-title="Russia",Muzyka Pervogo (1080p)
 https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",MuzzOne
 https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
-#EXTINF:-1 group-title="Russia",Nano (576p)
-http://stream.mcquack.net/419/index.m3u8
 #EXTINF:-1 group-title="Russia",Nano HD (1080p)
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Nasha Tema (1080p)
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Nashe HD (576p)
-http://stream.mcquack.net/217/index.m3u8
-#EXTINF:-1 group-title="Russia",Nashe Lubimoe Kino (576p)
-http://s7.merlive.am/lubimoekino/index.m3u8
-#EXTINF:-1 group-title="Russia",Nashe Lubimoe Kino Ukraine (1080p)
-http://stream.mcquack.net/456/index.m3u8
-#EXTINF:-1 group-title="Russia",Nashe muzhskoe HD (1080p)
-http://stream.mcquack.net/362/index.m3u8
 #EXTINF:-1 group-title="Russia",Nashe Novoe Kino (1080p)
 https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",National Geographic (Russia) (1080p)
@@ -751,18 +683,14 @@ http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
 https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",National Geographic Wild (Russia) HD
 http://178.76.68.60:7442/50/mpegts
-#EXTINF:-1 group-title="Russia",Nauka (Russia) (1080p)
+#EXTINF:-1 group-title="Russia",Nauka (1080p)
 http://31.148.48.15/Nauka_2.0/index.m3u8
-#EXTINF:-1 group-title="Russia",Nauka (Ukraine) (576p)
-http://stream.mcquack.net/403/index.m3u8
 #EXTINF:-1 group-title="Russia",Nevskiy (1080p)
 https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
 #EXTINF:-1 group-title="Russia",Next TV (1080p) [Not 24/7]
 http://gohoski.fvds.ru:3000/mediabay/601/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Nick Jr. (Russia) (576p)
-http://stream.mcquack.net/220/index.m3u8
-#EXTINF:-1 group-title="Russia",Nickelodeon (Russia) (576p)
-http://stream.mcquack.net/443/index.m3u8
+https://stream8.cinerama.uz/1501/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Nickelodeon CIS (1080p)
 https://stream8.cinerama.uz/1500/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Nicktoons CIS (1080p)
@@ -779,12 +707,10 @@ https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 http://31.131.139.253:9002/novoros/index.m3u8
 #EXTINF:-1 group-title="Russia",Novosilky TV (720p)
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
-#EXTINF:-1 group-title="Russia",Novyi Channel (1080p)
-http://stream.mcquack.net/157/index.m3u8
 #EXTINF:-1 group-title="Russia",NST (576p)
-http://stream.mcquack.net/207/index.m3u8
+https://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="Russia",NTK (576p)
-http://stream.mcquack.net/389/index.m3u8
+https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",NTK 21 [Geo-blocked]
 https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
 #EXTINF:-1 group-title="Russia",NTM (720p) [Not 24/7]
@@ -804,13 +730,11 @@ https://cdn.ntv.ru/ntv7/playlist.m3u8
 #EXTINF:-1 group-title="Russia",NTV (Russia) HD (1080p)
 http://flussonic.linkintel.ru/ntv/index.m3u8
 #EXTINF:-1 group-title="Russia",NTV Law (576p)
-http://s7.merlive.am/ntvpravo/index.m3u8
+https://cdn.ntv.ru/th_pravo/playlist.m3u8
 #EXTINF:-1 group-title="Russia",NTV Series (576p)
-http://s7.merlive.am/NTVSerial/index.m3u8
+https://cdn.ntv.ru/th_serial/playlist.m3u8
 #EXTINF:-1 group-title="Russia",NTV Sledstviye veli (1080p) [Geo-blocked]
 https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
-#EXTINF:-1 group-title="Russia",NTV Stil zhizn (576p)
-http://s7.merlive.am/ntvstil/index.m3u8
 #EXTINF:-1 group-title="Russia",NTV Style (576p)
 https://cdn.ntv.ru/th_style/playlist.m3u8
 #EXTINF:-1 group-title="Russia",NTV Vitrina (720p)
@@ -819,8 +743,6 @@ https://cdn.ntv.ru/vitrina/index.m3u8
 http://178.134.1.158:8081/ntvhit/index.m3u8
 #EXTINF:-1 group-title="Russia",NVK Sakha (1080p) [Not 24/7]
 https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
-#EXTINF:-1 group-title="Russia",O! (576p)
-http://stream.mcquack.net/60/index.m3u8
 #EXTINF:-1 group-title="Russia",O! International (720p)
 http://88.212.15.50/live/test_telekanal_o/playlist.m3u8
 #EXTINF:-1 group-title="Russia",O'zbekiston (576p)
@@ -831,14 +753,10 @@ http://31.148.48.15/O2_HD/index.m3u8
 http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
 #EXTINF:-1 group-title="Russia",Ohotnik i rybolov (576i)
 https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Russia",Ohotnik i rybolov HD (1080p)
-http://stream.mcquack.net/194/index.m3u8
 #EXTINF:-1 group-title="Russia",Okhota i rybalka (1080p)
 https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Okko Futbol (576p)
 http://178.124.179.122:8080/Setanta1/index.m3u8
-#EXTINF:-1 group-title="Russia",Okko Prajm Sport (1080p)
-http://stream.mcquack.net/493/index.m3u8
 #EXTINF:-1 group-title="Russia",Oplot 2 (720p) [Geo-blocked]
 http://91.224.16.9:7779/Oplot_2/index.m3u8
 #EXTINF:-1 group-title="Russia",Oplot TV (1080p) [Geo-blocked]
@@ -851,10 +769,6 @@ https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
 http://gohoski.fvds.ru:3000/mediabay/697/playlist.m3u8
 #EXTINF:-1 group-title="Russia",OSN (1080p)
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Ost West 24 (1080p)
-http://stream.mcquack.net/455/index.m3u8
-#EXTINF:-1 group-title="Russia",Ostrosyuzhetnoye HD (1080p)
-http://stream.mcquack.net/214/index.m3u8
 #EXTINF:-1 group-title="Russia",Otkritiy mir. Zdorove (576p)
 https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 group-title="Russia",OTR (576p)
@@ -867,8 +781,6 @@ https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist
 https://tv.patefona.com/tv/live.m3u8
 #EXTINF:-1 group-title="Russia",Patriot (720p)
 https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
-#EXTINF:-1 group-title="Russia",Peretz International (576p)
-http://stream.mcquack.net/121/index.m3u8
 #EXTINF:-1 group-title="Russia",Perviy Informationniy HD (1080p)
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Perviy Krymskiy (720p)
@@ -885,12 +797,8 @@ https://cdn-dvr.ntv.ru/Pes/index.m3u8
 https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
 #EXTINF:-1 group-title="Russia",Poehali! (1080p)
 http://31.148.48.15/Poehali/index.m3u8
-#EXTINF:-1 group-title="Russia",Premialnoe HD (1080p)
-http://stream.mcquack.net/421/index.m3u8
 #EXTINF:-1 group-title="Russia",Priklyucheniya (576p)
 https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Russia",Priklyucheniya HD (1080p)
-http://stream.mcquack.net/198/index.m3u8
 #EXTINF:-1 group-title="Russia",Prima (Russia) (1080p)
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 #EXTINF:-1 group-title="Russia",Pro Business (720p)
@@ -905,8 +813,6 @@ http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Qonaev Media
 https://s.qonaevtv.kz/live/qonaev/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Quiz TV (1080p)
-http://stream.mcquack.net/397/index.m3u8
 #EXTINF:-1 group-title="Russia",Rada TV (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Radio 1 (Russia) (720p) [Geo-blocked]
@@ -919,10 +825,6 @@ https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
 http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
 #EXTINF:-1 group-title="Russia",Radost Moya (576p)
 http://31.148.48.15/Radost_moya/index.m3u8
-#EXTINF:-1 group-title="Russia",RAZ 1 (1080p)
-http://stream.mcquack.net/463/index.m3u8
-#EXTINF:-1 group-title="Russia",RAZ 2 (1080p)
-http://stream.mcquack.net/464/index.m3u8
 #EXTINF:-1 group-title="Russia",RAZ 3 International
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1 group-title="Russia",RBK-TV (1080p)
@@ -943,8 +845,6 @@ https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
 #EXTINF:-1 group-title="Russia",RT Documentary Russian (1080p)
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:-1 group-title="Russia",RTG TV HD (1080p)
-http://s7.merlive.am/rtgtv/index.m3u8
 #EXTINF:-1 group-title="Russia",RTN (United States)
 http://4.59.210.197:8815/udp/127.0.0.1:6002
 #EXTINF:-1 group-title="Russia",RTR-Planeta (720p) [Geo-blocked]
@@ -1001,20 +901,16 @@ https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 group-title="Russia",Russian Extreme (576p)
 http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
-#EXTINF:-1 group-title="Russia",Russian MusicBox (576p)
-http://stream.mcquack.net/319/index.m3u8
 #EXTINF:-1 group-title="Russia",Russkiy Bestseller (576p)
-http://stream.mcquack.net/208/index.m3u8
+http://31.148.48.15/Russkiy_Bestseller/index.m3u8
 #EXTINF:-1 group-title="Russia",Russkiy Detektiv (576p)
-http://stream.mcquack.net/204/index.m3u8
+http://31.148.48.15/Russkiy_Detektiv/index.m3u8
 #EXTINF:-1 group-title="Russia",Russkiy Illusion (576p)
 http://31.148.48.15/Russkiy_illusion/index.m3u8
 #EXTINF:-1 group-title="Russia",Russkiy roman (1080p)
 http://31.148.48.15/Russkiy_Roman_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Rybalka i okhota (576p)
 https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Russia",Rybolov (576p)
-http://stream.mcquack.net/264/index.m3u8
 #EXTINF:-1 group-title="Russia",Ryzhiy (576i)
 https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",RZD TV (1080p) [Geo-blocked]
@@ -1034,13 +930,7 @@ https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
 #EXTINF:-1 group-title="Russia",Saphire (1080p)
 http://77.232.131.211/Sapfir/manifest.m3u8
 #EXTINF:-1 group-title="Russia",Sarafan (576p)
-http://s7.merlive.am/Sarafan/index.m3u8
-#EXTINF:-1 group-title="Russia",Setanta Sports 1 Eurasia (1080p)
-http://stream.mcquack.net/234/index.m3u8
-#EXTINF:-1 group-title="Russia",Setanta Sports 2 Eurasia (1080p)
-http://stream.mcquack.net/235/index.m3u8
-#EXTINF:-1 group-title="Russia",Setanta Sports+ Ukraine (1080p)
-http://stream.mcquack.net/390/index.m3u8
+http://31.148.48.15/Sarafan/index.m3u8
 #EXTINF:-1 group-title="Russia",Seven (576p)
 http://31.148.48.15/7TV/index.m3u8
 #EXTINF:-1 group-title="Russia",Sever (1080p)
@@ -1053,12 +943,8 @@ http://catchup.videoline.ru/shanson/index.m3u8
 http://stream0.tv41.ru/live.m3u8
 #EXTINF:-1 group-title="Russia",Shef (1080p)
 https://cdn-dvr.ntv.ru/Shef/index.m3u8
-#EXTINF:-1 group-title="Russia",Shokiruyushchee HD (1080p)
-http://stream.mcquack.net/75/index.m3u8
 #EXTINF:-1 group-title="Russia",Shopping Live (720p)
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Shot TV (576p)
-http://s7.merlive.am/SHOTTV/index.m3u8
 #EXTINF:-1 group-title="Russia",Sibir 24 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
 #EXTINF:-1 group-title="Russia",Sibir 24 KYA (1080p)
@@ -1111,12 +997,10 @@ https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 http://31.148.5.241/kanal_12/index.m3u8
 #EXTINF:-1 group-title="Russia",Sport (Kyrgyzstan) (480p) [Not 24/7]
 https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
-#EXTINF:-1 group-title="Russia",Sport 1 Baltic (1080p)
-http://stream.mcquack.net/461/index.m3u8
 #EXTINF:-1 group-title="Russia",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
-#EXTINF:-1 group-title="Russia",Star Cinema (576p)
-http://s7.merlive.am/starsinema/index.m3u8
+#EXTINF:-1 group-title="Russia",Star Cinema
+https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Star Family (1080p)
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Russia",START Air (1080p)
@@ -1129,8 +1013,6 @@ https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Russia",STS (576p)
 http://31.148.5.241/kanal_13/index.m3u8
-#EXTINF:-1 group-title="Russia",STS HD (1080p)
-http://stream.mcquack.net/138/index.m3u8
 #EXTINF:-1 group-title="Russia",STS kids (1080p)
 http://31.148.48.15/STS_Kids_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",STS Love (576i)
@@ -1141,8 +1023,6 @@ http://86.57.147.236/HLS/ctvby/playlist.m3u8
 https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Subbota! (1080p)
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
-#EXTINF:-1 group-title="Russia",Subbota! HD (1080p)
-http://stream.mcquack.net/269/index.m3u8
 #EXTINF:-1 group-title="Russia",SuperGeroi (1080p)
 http://31.148.48.15/Malish_TV/index.m3u8
 #EXTINF:-1 group-title="Russia",Surgut 24
@@ -1159,8 +1039,6 @@ https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
 https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Tavriya (576p)
 https://streaming.televizor-24-tochka.ru/live/24.m3u8
-#EXTINF:-1 group-title="Russia",Tayny Galaktiki (576p)
-http://s7.merlive.am/tainigalaktiki/index.m3u8
 #EXTINF:-1 group-title="Russia",TBN Baltia (1080p)
 http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
 #EXTINF:-1 group-title="Russia",TDK 42 (720p)
@@ -1177,24 +1055,18 @@ https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
 http://31.148.48.15/Teleputeshestviya/index.m3u8
 #EXTINF:-1 group-title="Russia",Telplus (360p) [Not 24/7]
 https://streaming.astrakhan.ru/telplushd/playlist.m3u8
-#EXTINF:-1 group-title="Russia",TERRA (1080p)
-http://s7.merlive.am/TerraHD/index.m3u8
-#EXTINF:-1 group-title="Russia",Terra (576p)
-http://stream.mcquack.net/402/index.m3u8
+#EXTINF:-1 group-title="Russia",TERRA (720p)
+http://31.148.48.15/Terra_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",The Explorers (1080p)
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1 group-title="Russia",TiJi (576p)
 http://flussonic.linkintel.ru/tiji/index.m3u8
 #EXTINF:-1 group-title="Russia",TKR (1080p) [Not 24/7]
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Russia",TLC (Russia) (1080p)
-http://stream.mcquack.net/168/index.m3u8
 #EXTINF:-1 group-title="Russia",TNT (Russia) (576p)
 http://31.148.5.241/kanal_19/index.m3u8
 #EXTINF:-1 group-title="Russia",TNT (Russia) HD (1080p)
 http://45.153.24.78/TNT/index.m3u8
-#EXTINF:-1 group-title="Russia",TNT International (480p)
-http://91.228.35.249:8001/1:0:1:6a7:3138:13e:820000:0:0:0:
 #EXTINF:-1 group-title="Russia",TNT International SD (480p)
 https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
 #EXTINF:-1 group-title="Russia",TNT4 (576p)
@@ -1206,31 +1078,21 @@ https://stream8.cinerama.uz/1062/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",TNV-Tatarstan (720p)
 https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
 #EXTINF:-1 group-title="Russia",Tochka otryva (576p)
-http://s7.merlive.am/tochkaotriva/index.m3u8
+https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Tochka TV (576p)
 http://31.148.48.15/Tochka_TV/index.m3u8
-#EXTINF:-1 group-title="Russia",Tochka.rf (1080p)
-http://s7.merlive.am/HDLife/index.m3u8
 #EXTINF:-1 group-title="Russia",Tolk (720p)
 http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Tonus (576p)
 http://194.143.148.28:8080/Mir24/index.m3u8
 #EXTINF:-1 group-title="Russia",Tooku (1080p)
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Top Secret (576p)
-http://s7.merlive.am/sovershennosekretno/index.m3u8
 #EXTINF:-1 group-title="Russia",Trace Sport Stars Russia (720p)
 https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Russia",Travel Channel (Russia) (1080p)
-http://stream.mcquack.net/231/index.m3u8
 #EXTINF:-1 group-title="Russia",Travel+Adventure (1080p)
 http://31.148.48.15/Travel_Adventure_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",Travel+Adventure HD (1080p)
 http://77.232.131.211/TravelAdventureHD/index.m3u8
-#EXTINF:-1 group-title="Russia",Travelxp Russia (1080p)
-http://stream.mcquack.net/451/index.m3u8
-#EXTINF:-1 group-title="Russia",Trofei (1080p)
-http://stream.mcquack.net/357/index.m3u8
 #EXTINF:-1 group-title="Russia",Tsargrad TV (1080p) [Geo-blocked]
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
 #EXTINF:-1 group-title="Russia",TSV (1080p)
@@ -1239,8 +1101,6 @@ https://tsv.md/stream/hls/tsv-online/index.m3u8
 https://alpha.tv.online.tm/hls/ch007.m3u8
 #EXTINF:-1 group-title="Russia",TV 21 (576p)
 http://178.134.1.158:8081/TVXXI/index.m3u8
-#EXTINF:-1 group-title="Russia",TV 21 International (576p)
-http://stream.mcquack.net/152/index.m3u8
 #EXTINF:-1 group-title="Russia",TV BRICS Russian (1080p)
 http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 group-title="Russia",TV Centr (576p)
@@ -1257,8 +1117,6 @@ https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 http://31.148.5.241/kanal_15/index.m3u8
 #EXTINF:-1 group-title="Russia",TV-3 Belarus (576p)
 http://178.124.179.122:8080/TB-3/index.m3u8
-#EXTINF:-1 group-title="Russia",TV-3 HD (1080p)
-http://stream.mcquack.net/136/index.m3u8
 #EXTINF:-1 group-title="Russia",TV1.KG (1080p)
 http://212.2.225.30:1935/live/site.stream/playlist.m3u8
 #EXTINF:-1 group-title="Russia",TV1000 Russian Kino Global
@@ -1292,13 +1150,11 @@ http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
 #EXTINF:-1 group-title="Russia",Ural 24 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 #EXTINF:-1 group-title="Russia",Usadba (576p)
-http://stream.mcquack.net/211/index.m3u8
+https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",UzReport TV (1080p)
 https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Russia",V gostyakh u skazki (1080p)
 https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Russia",V mire zhivotnykh (1080p)
-http://stream.mcquack.net/241/index.m3u8
 #EXTINF:-1 group-title="Russia",Velvet. European Movies (1080p)
 https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8
 #EXTINF:-1 group-title="Russia",Velvet. Golden Collection (1080p)
@@ -1334,27 +1190,17 @@ http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 group-title="Russia",Viasat Kino World
 http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 group-title="Russia",viju Explore (576p)
-http://stream.mcquack.net/239/index.m3u8
+https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",viju History (576p)
 http://178.124.179.122:8080/HistoryHD/index.m3u8
 #EXTINF:-1 group-title="Russia",viju Nature (1080p)
 https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",viju TV1000 (576p)
-http://stream.mcquack.net/110/index.m3u8
+https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",viju TV1000 action (1080p)
 https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",viju TV1000 russkoe (1080p)
 https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Russia",viju+ Comedy HD (1080p)
-http://stream.mcquack.net/201/index.m3u8
-#EXTINF:-1 group-title="Russia",viju+ Megahit HD (1080p)
-http://stream.mcquack.net/200/index.m3u8
-#EXTINF:-1 group-title="Russia",viju+ Planet HD (1080p)
-http://stream.mcquack.net/240/index.m3u8
-#EXTINF:-1 group-title="Russia",viju+ Premiere HD (1080p)
-http://stream.mcquack.net/202/index.m3u8
-#EXTINF:-1 group-title="Russia",viju+ Serial HD (1080p)
-http://stream.mcquack.net/311/index.m3u8
 #EXTINF:-1 group-title="Russia",viju+ Sport (1080p)
 https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Vital Drive
@@ -1375,8 +1221,6 @@ http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist
 https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8
 #EXTINF:-1 group-title="Russia",Volleyball (1080p)
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Voprosy i Otvety (576p)
-http://stream.mcquack.net/76/index.m3u8
 #EXTINF:-1 group-title="Russia",Vostok 24 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
 #EXTINF:-1 group-title="Russia",Vremya (720p)
@@ -1384,7 +1228,7 @@ https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8
 #EXTINF:-1 group-title="Russia",YaPervyy (1080p)
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Yuvelirochka (576p)
-http://s7.merlive.am/uvelirochka/index.m3u8
+https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Za! TV (576p)
 https://streaming.televizor-24-tochka.ru/live/25.m3u8
 #EXTINF:-1 group-title="Russia",Zagorodnaya Zhizn (1080p)
@@ -1395,10 +1239,6 @@ https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Zhivaya Planeta (576p)
 https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Russia",Zhivaya priroda (1080p)
-http://stream.mcquack.net/83/index.m3u8
-#EXTINF:-1 group-title="Russia",Zhivaya priroda HD (1080p)
-http://stream.mcquack.net/225/index.m3u8
 #EXTINF:-1 group-title="Russia",Zhivi! (1080p)
 http://31.148.48.15/Zhivi/index.m3u8
 #EXTINF:-1 group-title="Russia",Zo'r TV (576p)
@@ -1406,11 +1246,9 @@ https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Russia",Zoo TV (576p)
 http://31.148.48.15/Zoo_TV/index.m3u8
 #EXTINF:-1 group-title="Russia",Zoopark (576p)
-http://s7.merlive.am/zoopark/index.m3u8
+https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Zvezda (1080p)
 http://51.158.144.33:2021/zvezda/index.m3u8
-#EXTINF:-1 group-title="Russia",Zvezda +4 (576p)
-http://s7.merlive.am/Zvezda/index.m3u8
 #EXTINF:-1 group-title="Russia",Zvezda HD (1080p)
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Zvezda Plus HD (1080p)
@@ -1445,6 +1283,8 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Afyon Türk TV
 https://5be5d840359c6.streamlock.net/afyonturktv/afyonturktv/playlist.m3u8
+#EXTINF:-1 group-title="Turkiye",Agro TV (Turkiye) (1080p)
+https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 #EXTINF:-1 group-title="Turkiye",Akit TV
 https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8
 #EXTINF:-1 group-title="Turkiye",Aksu TV (720p)
