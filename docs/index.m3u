@@ -47,6 +47,8 @@ https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3
 https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",3ABN Russia (720p)
 https://hls.tv.3angels.ru/stream.m3u8
+#EXTINF:-1 group-title="Russia",4Y
+https://allinonereborn2.online/xc/index.php?id=293545
 #EXTINF:-1 group-title="Russia",5 minut tishiny (1080p)
 https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
 #EXTINF:-1 group-title="Russia",555 (720p)
@@ -1019,6 +1021,8 @@ http://31.148.48.15/Terra_HD/index.m3u8
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1 group-title="Russia",TiJi (576p)
 http://flussonic.linkintel.ru/tiji/index.m3u8
+#EXTINF:-1 group-title="Russia",Timeless Dizi Channel (Russia)
+https://allinonereborn2.online/xc/index.php?id=293310
 #EXTINF:-1 group-title="Russia",TKR (1080p) [Not 24/7]
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Russia",TNT (Russia) (576p)
