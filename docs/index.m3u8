@@ -9,6 +9,8 @@ http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 https://operativmm.az/tvs/az/stream9/index.m3u8
 #EXTINF:-1 group-title="Azerbaijan",Aznews TV (720p) [Not 24/7]
 https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
+#EXTINF:-1 group-title="Azerbaijan",CBC (Azerbaijan) [Geo-blocked]
+http://185.118.50.218/cbc/video.m3u8
 #EXTINF:-1 group-title="Azerbaijan",CBC Sport [Geo-blocked]
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
 #EXTINF:-1 group-title="Azerbaijan",Kanal S
@@ -569,8 +571,6 @@ http://31.148.48.15/Match_Strana/index.m3u8
 http://31.148.5.241/kanal_3/index.m3u8
 #EXTINF:-1 group-title="Russia",MCM Top (Russia) (576p)
 http://46.32.176.50/mcmtop/index.m3u8
-#EXTINF:-1 group-title="Russia",Mezzo Live
-http://45.84.187.172:3001/udp/239.10.10.76:5000
 #EXTINF:-1 group-title="Russia",Millet (720p)
 https://live1.1tvcrimea.ru/milletlive.m3u8
 #EXTINF:-1 group-title="Russia",Mini Disco (720p) [Geo-blocked]
@@ -917,6 +917,8 @@ https://simf.1tvcrimea.ru/simferopol24.m3u8
 https://hls.simon.ua/live-HD/live/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Skoraya pomoshch (1080p)
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
+#EXTINF:-1 group-title="Russia",Smile TV (720p)
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Smotrim 100% Detskoe (1080p)
 https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
 #EXTINF:-1 group-title="Russia",Smotrim 100% Fakty (1080p)
