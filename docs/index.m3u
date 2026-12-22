@@ -9,7 +9,7 @@ http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 https://operativmm.az/tvs/az/stream9/index.m3u8
 #EXTINF:-1 group-title="Azerbaijan",Aznews TV (720p) [Not 24/7]
 https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
-#EXTINF:-1 group-title="Azerbaijan",CBC (Azerbaijan) [Geo-blocked]
+#EXTINF:-1 group-title="Azerbaijan",CBC [Geo-blocked]
 http://185.118.50.218/cbc/video.m3u8
 #EXTINF:-1 group-title="Azerbaijan",CBC Sport [Geo-blocked]
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
@@ -247,47 +247,47 @@ https://stream.russian-tv.com/stream?channel=karusel
 http://185.37.150.46/Karusel/index.m3u8
 #EXTINF:-1 group-title="Russia",Carousel International (576p)
 https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Russia",Cartoon Classics (Russia)
+#EXTINF:-1 group-title="Russia",Cartoon Classics
 http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 group-title="Russia",Cartoon Network CEE Ukraine (576p)
 http://45.132.87.69:8080/cartoon_network/index.m3u8
 #EXTINF:-1 group-title="Russia",CGTN Russian (1080p)
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Channel 10 (Russia) (576i)
+#EXTINF:-1 group-title="Russia",Channel 10 (576i)
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
 #EXTINF:-1 group-title="Russia",Channel 12 (1080p)
 https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Channel 4 (Russia) (1080p)
+#EXTINF:-1 group-title="Russia",Channel 4 (1080p)
 https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
-#EXTINF:-1 group-title="Russia",Channel 5 (Russia) (576p)
+#EXTINF:-1 group-title="Russia",Channel 5 (576p)
 http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 group-title="Russia",Channel 5 International (576i)
 https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
-#EXTINF:-1 group-title="Russia",Channel 7 (Kazakhstan) (576p)
+#EXTINF:-1 group-title="Russia",Channel 7 (576p)
 https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Russia",Channel 8 (Russia) (576p)
+#EXTINF:-1 group-title="Russia",Channel 8 (576p)
 http://45.11.139.43:8555/8kanal/index.m3u8
 #EXTINF:-1 group-title="Russia",Channel 8 International (576p) [Geo-blocked]
 http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Channel 8 Novosibirsk (480i)
 https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Channel 9 (Israel) (1080p)
+#EXTINF:-1 group-title="Russia",Channel 9 (1080p)
 https://contact.gostreaming.tv/Con-11/index.m3u8
-#EXTINF:-1 group-title="Russia",Channel One (Russia) (1080p)
+#EXTINF:-1 group-title="Russia",Channel One (1080p)
 http://31.148.48.15/Pervii_kanal_HD/index.m3u8
-#EXTINF:-1 group-title="Russia",Channel One (Russia) Europa (1080p)
-https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
-#EXTINF:-1 group-title="Russia",Channel One (Russia) HD (720p)
-https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1 group-title="Russia",Channel One CIS (576p)
 https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Russia",Channel One Eurasia (576p)
 https://fs.uplink.kz/perviy_kanal_evrasia/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Russia",Channel One Europa (1080p)
+https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
+#EXTINF:-1 group-title="Russia",Channel One HD (720p)
+https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1 group-title="Russia",Channel-16 (406p) [Not 24/7]
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Che! (576p)
 http://flussonic.linkintel.ru/che/index.m3u8
-#EXTINF:-1 group-title="Russia",Cinema (Russia) (576p)
+#EXTINF:-1 group-title="Russia",Cinema (576p)
 http://flussonic.linkintel.ru/cinema/index.m3u8
 #EXTINF:-1 group-title="Russia",City Eden AutoGid [Not 24/7]
 https://cityeden.catcast.tv/content/47515/index.m3u8
@@ -395,7 +395,7 @@ http://46.32.176.50/extremesport/index.m3u8
 http://31.148.48.15/Fan/index.m3u8
 #EXTINF:-1 group-title="Russia",Fashion&LifeStyle (1080p)
 http://31.148.48.15/Fashion_One_HD/index.m3u8
-#EXTINF:-1 group-title="Russia",FashionTV (Russia) (1080p)
+#EXTINF:-1 group-title="Russia",FashionTV (1080p)
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Feniks plus Kino (576p)
 http://31.148.48.15/Feniks_plus_kino/index.m3u8
@@ -541,7 +541,7 @@ https://sevas.1tvcrimea.ru/legendarniy24.m3u8
 https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
 #EXTINF:-1 group-title="Russia",Leomax 24 (1080p)
 https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Life TV (Estonia) (432p) [Not 24/7]
+#EXTINF:-1 group-title="Russia",Life TV (432p) [Not 24/7]
 http://lifetv.bitflip.ee/live/stream1_1/index.m3u8
 #EXTINF:-1 group-title="Russia",Lugansk 24 (576p)
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
@@ -569,7 +569,7 @@ http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 http://31.148.48.15/Match_Strana/index.m3u8
 #EXTINF:-1 group-title="Russia",Match! Ultra (1080p)
 http://31.148.5.241/kanal_3/index.m3u8
-#EXTINF:-1 group-title="Russia",MCM Top (Russia) (576p)
+#EXTINF:-1 group-title="Russia",MCM Top (576p)
 http://46.32.176.50/mcmtop/index.m3u8
 #EXTINF:-1 group-title="Russia",Millet (720p)
 https://live1.1tvcrimea.ru/milletlive.m3u8
@@ -651,11 +651,11 @@ http://185.23.80.23:8080/NANO_HD/index.m3u8
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Nashe Novoe Kino (576p)
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
-#EXTINF:-1 group-title="Russia",National Geographic (Russia) (1080p)
+#EXTINF:-1 group-title="Russia",National Geographic (1080p)
 http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
-#EXTINF:-1 group-title="Russia",National Geographic Wild (Russia) (576p)
+#EXTINF:-1 group-title="Russia",National Geographic Wild (576p)
 https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Russia",National Geographic Wild (Russia) HD
+#EXTINF:-1 group-title="Russia",National Geographic Wild HD
 http://178.76.68.60:7442/50/mpegts
 #EXTINF:-1 group-title="Russia",Nauka (1080p)
 http://31.148.48.15/Nauka_2.0/index.m3u8
@@ -667,7 +667,7 @@ http://gohoski.fvds.ru:3000/mediabay/601/playlist.m3u8
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Nizhniy Novgorod 24 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
-#EXTINF:-1 group-title="Russia",Nostalgia (Russia) (576p)
+#EXTINF:-1 group-title="Russia",Nostalgia (576p)
 http://176.118.197.101/Nostalgiya/index.m3u8
 #EXTINF:-1 group-title="Russia",NovgorOblTV [Geo-blocked]
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
@@ -685,17 +685,17 @@ https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
 #EXTINF:-1 group-title="Russia",NTS (1080p) [Not 24/7]
 https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
-#EXTINF:-1 group-title="Russia",NTV (Russia) (576p)
+#EXTINF:-1 group-title="Russia",NTV (576p)
 http://31.148.5.241/kanal_4/index.m3u8
-#EXTINF:-1 group-title="Russia",NTV (Russia) +1 (576p)
+#EXTINF:-1 group-title="Russia",NTV +1 (576p)
 https://cdn.ntv.ru/ntv1/playlist.m3u8
-#EXTINF:-1 group-title="Russia",NTV (Russia) +2 (576p)
+#EXTINF:-1 group-title="Russia",NTV +2 (576p)
 https://cdn.ntv.ru/ntv2/playlist.m3u8
-#EXTINF:-1 group-title="Russia",NTV (Russia) +4 (576p)
+#EXTINF:-1 group-title="Russia",NTV +4 (576p)
 https://cdn.ntv.ru/ntv4/playlist.m3u8
-#EXTINF:-1 group-title="Russia",NTV (Russia) +7 (576p)
+#EXTINF:-1 group-title="Russia",NTV +7 (576p)
 https://cdn.ntv.ru/ntv7/playlist.m3u8
-#EXTINF:-1 group-title="Russia",NTV (Russia) HD (1080p)
+#EXTINF:-1 group-title="Russia",NTV HD (1080p)
 http://flussonic.linkintel.ru/ntv/index.m3u8
 #EXTINF:-1 group-title="Russia",NTV Law (576p)
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
@@ -737,7 +737,7 @@ http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 group-title="Russia",OTR (576p)
 http://31.148.5.241/kanal_9/index.m3u8
-#EXTINF:-1 group-title="Russia",OTV (Estonia)
+#EXTINF:-1 group-title="Russia",OTV
 http://88.212.7.14/live/otv/playlist.m3u8
 #EXTINF:-1 group-title="Russia",OTV-Prim (720p)
 https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
@@ -761,7 +761,7 @@ https://cdn-dvr.ntv.ru/Pes/index.m3u8
 https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
 #EXTINF:-1 group-title="Russia",Poehali! (1080p)
 http://31.148.48.15/Poehali/index.m3u8
-#EXTINF:-1 group-title="Russia",Prima (Russia) (1080p)
+#EXTINF:-1 group-title="Russia",Prima (1080p)
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 #EXTINF:-1 group-title="Russia",Pro Business (720p)
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
@@ -775,7 +775,7 @@ http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 https://s.qonaevtv.kz/live/qonaev/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Rada TV (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
-#EXTINF:-1 group-title="Russia",Radio 1 (Russia) (720p) [Geo-blocked]
+#EXTINF:-1 group-title="Russia",Radio 1 (720p) [Geo-blocked]
 https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
 #EXTINF:-1 group-title="Russia",Radio Mir (720p)
 https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
@@ -805,7 +805,7 @@ https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
 #EXTINF:-1 group-title="Russia",RT Documentary Russian (1080p)
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:-1 group-title="Russia",RTN (United States)
+#EXTINF:-1 group-title="Russia",RTN
 http://4.59.210.197:8815/udp/127.0.0.1:6002
 #EXTINF:-1 group-title="Russia",RTR-Planeta (720p) [Geo-blocked]
 https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
@@ -957,7 +957,7 @@ https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Spas (576p)
 http://31.148.5.241/kanal_12/index.m3u8
-#EXTINF:-1 group-title="Russia",Sport (Kyrgyzstan) (480p) [Not 24/7]
+#EXTINF:-1 group-title="Russia",Sport (480p) [Not 24/7]
 https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
 #EXTINF:-1 group-title="Russia",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
@@ -979,9 +979,9 @@ http://31.148.5.241/kanal_13/index.m3u8
 http://31.148.48.15/STS_Kids_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",STS Love (576i)
 https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
-#EXTINF:-1 group-title="Russia",STV (Belarus) (720p)
+#EXTINF:-1 group-title="Russia",STV (720p)
 http://86.57.147.236/HLS/ctvby/playlist.m3u8
-#EXTINF:-1 group-title="Russia",STV (Belarus) HD (720p)
+#EXTINF:-1 group-title="Russia",STV HD (720p)
 https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Subbota! (1080p)
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
@@ -1005,7 +1005,7 @@ http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
 https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Teatr (576p)
 http://31.148.48.15/Sochi_HD/index.m3u8
-#EXTINF:-1 group-title="Russia",Telecafe (Russia) (720p)
+#EXTINF:-1 group-title="Russia",Telecafe (720p)
 https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
 #EXTINF:-1 group-title="Russia",TeleDom
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
@@ -1019,13 +1019,13 @@ https://streaming.astrakhan.ru/telplushd/playlist.m3u8
 http://31.148.48.15/Terra_HD/index.m3u8
 #EXTINF:-1 group-title="Russia",The Explorers (1080p)
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
-#EXTINF:-1 group-title="Russia",TiJi (Russia) (576p)
+#EXTINF:-1 group-title="Russia",TiJi (576p)
 http://flussonic.linkintel.ru/tiji/index.m3u8
 #EXTINF:-1 group-title="Russia",TKR (1080p) [Not 24/7]
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Russia",TNT (Russia) (576p)
+#EXTINF:-1 group-title="Russia",TNT (576p)
 http://31.148.5.241/kanal_19/index.m3u8
-#EXTINF:-1 group-title="Russia",TNT (Russia) HD (1080p)
+#EXTINF:-1 group-title="Russia",TNT HD (1080p)
 http://45.153.24.78/TNT/index.m3u8
 #EXTINF:-1 group-title="Russia",TNT International SD (480p)
 https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
@@ -1081,7 +1081,7 @@ http://212.2.225.30:1935/live/site.stream/playlist.m3u8
 http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 group-title="Russia",TV15 (1080p) [Not 24/7]
 http://gohoski.fvds.ru:3000/mediabay/655/playlist.m3u8
-#EXTINF:-1 group-title="Russia",TVK (Russia) (576p)
+#EXTINF:-1 group-title="Russia",TVK (576p)
 https://air.tvk6.ru/tvk24/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Tvoe TV (1080p)
 http://tvoetv.space:8080/tvoetv/index.m3u8
@@ -1135,7 +1135,7 @@ https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
 #EXTINF:-1 group-title="Russia",Viasat Epic Drama Ukraine (576p)
 http://195.189.60.253/118/index.m3u8
-#EXTINF:-1 group-title="Russia",Viasat Kino (Ukraine)
+#EXTINF:-1 group-title="Russia",Viasat Kino
 http://138.201.201.47/playlist.php?id=viasat_kino
 #EXTINF:-1 group-title="Russia",Viasat Kino Action
 http://138.201.201.47/playlist.php?id=viasat_action
@@ -1237,7 +1237,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Afyon Türk TV
 https://5be5d840359c6.streamlock.net/afyonturktv/afyonturktv/playlist.m3u8
-#EXTINF:-1 group-title="Turkiye",Agro TV (Turkiye) (1080p)
+#EXTINF:-1 group-title="Turkiye",Agro TV (1080p)
 https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 #EXTINF:-1 group-title="Turkiye",Akit TV
 https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8
@@ -1255,11 +1255,11 @@ https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Aras TV (576p) [Not 24/7]
 http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
-#EXTINF:-1 group-title="Turkiye",AS TV (Turkiye) (900p)
+#EXTINF:-1 group-title="Turkiye",AS TV (900p)
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",ATV
 https://trkvz-live.daioncdn.net/atv/atv.m3u8
-#EXTINF:-1 group-title="Turkiye",ATV (Turkiye) (1080p)
+#EXTINF:-1 group-title="Turkiye",ATV (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTINF:-1 group-title="Turkiye",ATV Alanya (1080p)
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
@@ -1301,9 +1301,9 @@ https://d1grcygon2cylc.cloudfront.net/out/v1/39e430e8c1ce4a8d8176c7be8c743529/in
 http://139.162.182.79/live/test/index.m3u8
 #EXTINF:-1 group-title="Turkiye",BRT 1 (1080p)
 https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
-#EXTINF:-1 group-title="Turkiye",BRTV (Turkiye) (720p) [Geo-blocked]
+#EXTINF:-1 group-title="Turkiye",BRTV (720p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
-#EXTINF:-1 group-title="Turkiye",Cartoon Network (Turkiye)
+#EXTINF:-1 group-title="Turkiye",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 group-title="Turkiye",Cay TV (720p) [Geo-blocked]
 https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
@@ -1325,7 +1325,7 @@ https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/track_4_1000/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",DHA (720p) [Not 24/7]
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
-#EXTINF:-1 group-title="Turkiye",Disney Jr. (Turkiye) (1080p) [Geo-blocked]
+#EXTINF:-1 group-title="Turkiye",Disney Jr. (1080p) [Geo-blocked]
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
 #EXTINF:-1 group-title="Turkiye",Diyanet TV
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/rz1dvIHz4QFoG_0.m3u8
@@ -1335,7 +1335,7 @@ https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",DMAX
 https://mn-nl.mncdn.com/blutv_dmax_dvr/live_720p2000000/index.m3u8
-#EXTINF:-1 group-title="Turkiye",DMAX (Turkiye) (1080p)
+#EXTINF:-1 group-title="Turkiye",DMAX (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 group-title="Turkiye",DOST TV
 http://dost.stream.emsal.im/tv/live.m3u8
@@ -1381,7 +1381,7 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c05
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",FOX
 https://mn-nl.mncdn.com/blutv_foxtv2/live.m3u8
-#EXTINF:-1 group-title="Turkiye",FX (Turkiye) [Geo-blocked]
+#EXTINF:-1 group-title="Turkiye",FX [Geo-blocked]
 https://saran-live.ercdn.net/fx/index.m3u8
 #EXTINF:-1 group-title="Turkiye",Guneydogu TV (720p)
 https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
@@ -1435,7 +1435,7 @@ https://live.kanal7.com/live/kanal7AvrupaLive/index.m3u8
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Kanal D
 https://mn-nl.mncdn.com/blutv_kanald2/live.m3u8
-#EXTINF:-1 group-title="Turkiye",Kanal D (Turkiye) (1080p)
+#EXTINF:-1 group-title="Turkiye",Kanal D (1080p)
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 group-title="Turkiye",Kanal D Drama (1080p)
 http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
@@ -1461,7 +1461,7 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/k
 https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Lalegul TV (1080p)
 https://lbl.netmedya.net/hls/lalegultv.m3u8
-#EXTINF:-1 group-title="Turkiye",Life TV (Turkiye) (720p) [Not 24/7]
+#EXTINF:-1 group-title="Turkiye",Life TV (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Line TV (720p) [Not 24/7]
 https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
@@ -1503,7 +1503,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 group-title="Turkiye",NTV
 https://mn-nl.mncdn.com/blutv_ntv_dvr/live_720p2000000/index.m3u8
-#EXTINF:-1 group-title="Turkiye",NTV (Turkiye) (1080p)
+#EXTINF:-1 group-title="Turkiye",NTV (1080p)
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 group-title="Turkiye",Number 1 Ask (720p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
@@ -1531,7 +1531,7 @@ https://turkhls.persiana.live/hls/stream.m3u8
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Power Love (1080p)
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 group-title="Turkiye",Power TV (Turkiye) (1080p)
+#EXTINF:-1 group-title="Turkiye",Power TV (1080p)
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",PowerTurk Akustik (1080p)
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
@@ -1575,7 +1575,7 @@ https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 https://mn-nl.mncdn.com/blutv_sportstv2/live_720p2000000kbps/index.m3u8
 #EXTINF:-1 group-title="Turkiye",Star TV
 https://mn-nl.mncdn.com/blutv_startv2/live.m3u8
-#EXTINF:-1 group-title="Turkiye",Star TV (Turkiye) (720p)
+#EXTINF:-1 group-title="Turkiye",Star TV (720p)
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 #EXTINF:-1 group-title="Turkiye",Stingray Naturescape (1080p)
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
@@ -1659,7 +1659,7 @@ https://tv-trtturk.medya.trt.com.tr/master.m3u8
 https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 group-title="Turkiye",TurkHaber TV (1080p)
 https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
-#EXTINF:-1 group-title="Turkiye",TV 1 (Turkiye) (720p)
+#EXTINF:-1 group-title="Turkiye",TV 1 (720p)
 https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",TV 264 (1080p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
@@ -1675,7 +1675,7 @@ https://edge.taksimbilisim.com/tv52/bant1/playlist.m3u8
 http://canli.tvden.com.tr/hls/live.m3u8
 #EXTINF:-1 group-title="Turkiye",TV8
 http://213.115.248.46:9000/TR_-_TV_8_HD_PLUS/index.m3u8
-#EXTINF:-1 group-title="Turkiye",TV8 (Turkiye) (1080p)
+#EXTINF:-1 group-title="Turkiye",TV8 (1080p)
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
 #EXTINF:-1 group-title="Turkiye",TV8 INT
 https://mn-nl.mncdn.com/blutv_tv8_int2/live.m3u8
