@@ -1253,6 +1253,8 @@ https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Cartoon Network (Turkiye)
 http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 group-title="Turkiye",Cartoonito MENA Turkiye (1080p)
+http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8
 #EXTINF:-1 group-title="Turkiye",Cay TV (720p) [Geo-blocked]
 https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",Chasse & Peche (540p)
@@ -1489,6 +1491,8 @@ https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 group-title="Turkiye",PowerTurk TV (720p)
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:-1 group-title="Turkiye",Radyo Gunes (360p)
+https://hls.radyogunes.com/live-video/visual.m3u8
 #EXTINF:-1 group-title="Turkiye",RTG int.
 http://213.91.179.28:8000/play/a0bw
 #EXTINF:-1 group-title="Turkiye",RTG TV (720p)
